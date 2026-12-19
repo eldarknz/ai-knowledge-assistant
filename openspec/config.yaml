@@ -1,0 +1,32 @@
+schema: spec-driven
+
+context: |
+  Project: AI Knowledge Assistant — учебный проект для освоения AI Product Engineering.
+  Stack: React + Vite + TypeScript (frontend/), Go (backend/), PostgreSQL,
+  LLM: OpenAI API и Qwen4, streaming через SSE, Docker Compose, modular monolith.
+  Правила для агентов и lifecycle изменений: AGENTS.md, docs/technical/change-lifecycle.md.
+  Language: ru
+  All artifacts must be written in ru.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing

@@ -1,0 +1,24 @@
+# Артефакты сборки
+bin/
+dist/
+build/
+
+# Go
+*.test
+*.out
+coverage.out
+
+# Node
+node_modules/
+
+# Окружение и секреты
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# ОС
+.DS_Store
